@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+الأستاذ سعيد أبو سبحة | المحامي
+</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#081b2f;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+
+background:#0d223d;
+
+padding:25px 15px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+box-shadow:0 3px 20px rgba(0,0,0,.4);
+}
+
+.lawyer-name{
+
+width:100%;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+}
+
+.title-top{
+
+font-size:22px;
+
+font-weight:700;
+
+color:#d4af37;
+}
+
+.main-name{
+
+font-size:55px;
+
+font-weight:900;
+
+color:white;
+
+line-height:1.2;
+}
+
+.title-bottom{
+
+font-size:22px;
+
+font-weight:700;
+
+color:#d4af37;
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:20px;
+
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1600');
+
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+
+animation:fadeUp 1.5s;
+}
+
+.hero h1{
+
+font-size:70px;
+
+line-height:1.2;
+}
+
+.hero span{
+
+color:#d4af37;
+}
+
+.hero p{
+
+font-size:24px;
+
+margin-top:20px;
+}
+
+.btn{
+
+display:inline-block;
+
+margin-top:30px;
+
+padding:15px 35px;
+
+background:#d4af37;
+
+color:#081b2f;
+
+text-decoration:none;
+
+font-weight:bold;
+
+border-radius:10px;
+
+transition:.4s;
+}
+
+.btn:hover{
+
+transform:scale(1.08);
+}
+
+section{
+
+padding:100px 8%;
+}
+
+.title{
+
+text-align:center;
+
+font-size:45px;
+
+color:#d4af37;
+
+margin-bottom:50px;
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+
+gap:25px;
+}
+
+.card{
+
+background:#102946;
+
+padding:30px;
+
+border-radius:20px;
+
+transition:.5s;
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+border:1px solid #d4af37;
+}
+
+.card h3{
+
+color:#d4af37;
+
+margin-bottom:15px;
+}
+
+.reveal{
+
+opacity:0;
+
+transform:translateY(80px);
+
+transition:1s;
+}
+
+.reveal.active{
+
+opacity:1;
+
+transform:translateY(0);
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(60px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+.floating-whatsapp{
+
+position:fixed;
+
+left:20px;
+bottom:20px;
+
+background:#25D366;
+
+color:white;
+
+padding:15px 25px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-size:22px;
+
+font-weight:bold;
+
+z-index:9999;
+}
+
+@media(max-width:768px){
+
+.main-name{
+font-size:40px;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="lawyer-name">
+
+<div class="title-top">
+الأستاذ
+</div>
+
+<div class="main-name">
+سعيد أبو سبحة
+</div>
+
+<div class="title-bottom">
+المحامي
+</div>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+
+الدفاع عن
+<span>حقوقك</span>
+
+بثقة وعدالة
+
+</h1>
+
+<p>
+
+خبرة قانونية راسخة في خدمة العملاء والدفاع عن حقوقهم.
+
+</p>
+
+<a href="#contact" class="btn">
+
+احجز استشارة قانونية
+
+</a>
+
+</div>
+
+</section>
+
+<section id="about" class="reveal">
+
+<h2 class="title">
+من نحن
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>خبرة قانونية</h3>
+
+<p>
+خبرة واسعة في مختلف أنواع القضايا والاستشارات القانونية.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>تمثيل احترافي</h3>
+
+<p>
+تمثيل العملاء أمام المحاكم والجهات القضائية المختلفة.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>استشارات دقيقة</h3>
+
+<p>
+تقديم حلول قانونية متخصصة لحماية الحقوق.
+</p>
+
+</div>
+
+</div>
+
+</section><section id="services" class="reveal">
+
+<h2 class="title">
+الخدمات القانونية
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>القضايا الجنائية</h3>
+<p>
+الدفاع عن المتهمين في الجنايات والجنح وحضور التحقيقات أمام النيابة العامة والمحاكم الجنائية.
+</p>
+</div>
+
+<div class="card">
+<h3>القضايا المدنية</h3>
+<p>
+المنازعات المدنية والتعويضات والمطالبات المالية وقضايا العقود والملكية.
+</p>
+</div>
+
+<div class="card">
+<h3>الأحوال الشخصية</h3>
+<p>
+قضايا الطلاق والخلع والنفقة والحضانة والرؤية وكافة المنازعات الأسرية.
+</p>
+</div>
+
+<div class="card">
+<h3>صياغة العقود</h3>
+<p>
+إعداد وصياغة ومراجعة العقود المدنية والتجارية وعقود البيع والإيجار.
+</p>
+</div>
+
+<div class="card">
+<h3>قضايا الشركات</h3>
+<p>
+تأسيس الشركات وإعداد العقود التجارية وتقديم الاستشارات القانونية للشركات.
+</p>
+</div>
+
+<div class="card">
+<h3>الاستشارات القانونية</h3>
+<p>
+تقديم الاستشارات القانونية للأفراد والشركات في مختلف فروع القانون.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="legal" class="reveal">
+
+<h2 class="title">
+معلومات قانونية مهمة
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>حق الدفاع</h3>
+<p>
+لكل متهم الحق في الاستعانة بمحامٍ للدفاع عنه أمام جهات التحقيق والمحاكمة.
+</p>
+</div>
+
+<div class="card">
+<h3>العقد شريعة المتعاقدين</h3>
+<p>
+العقود الصحيحة ملزمة لأطرافها ولا يجوز تعديلها إلا وفقاً للقانون.
+</p>
+</div>
+
+<div class="card">
+<h3>التقادم</h3>
+<p>
+بعض الحقوق تسقط بمرور مدة زمنية محددة إذا لم يتم المطالبة بها قانونياً.
+</p>
+</div>
+
+<div class="card">
+<h3>توثيق العقود</h3>
+<p>
+توثيق العقود والمستندات القانونية يحافظ على الحقوق ويمنع النزاعات.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="team" class="reveal">
+
+<h2 class="title">
+فريق العمل
+</h2>
+
+<div class="cards">
+
+<div class="card" style="text-align:center;">
+
+<h3>
+المستشار القانوني
+</h3>
+
+<p style="
+font-size:30px;
+font-weight:900;
+color:#d4af37;
+">
+الأستاذ سعيد أبو سبحة
+</p>
+
+<p>
+محامٍ ومستشار قانوني متخصص في تقديم الاستشارات القانونية والتمثيل أمام المحاكم بمختلف درجاتها.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="reveal">
+
+<h2 class="title">
+تواصل معنا
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+العنوان
+</h3>
+
+<p>
+مدينة ههيا - محافظة الشرقية
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+الهاتف
+</h3>
+
+<p>
+01146646525
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+واتساب
+</h3>
+
+<p>
+متاح يومياً لاستقبال الاستشارات القانونية.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<a href="https://wa.me/201146646525"
+class="floating-whatsapp">
+
+واتساب
+
+</a>
+
+<footer style="
+background:#04101d;
+padding:40px;
+text-align:center;
+margin-top:50px;
+">
+
+<h3 style="color:#d4af37;">
+الأستاذ سعيد أبو سبحة
+</h3>
+
+<p>
+للمحاماة والاستشارات القانونية
+</p>
+
+<p>
+© جميع الحقوق محفوظة 2026
+</p>
+
+</footer>
+
+<script>
+
+window.addEventListener('scroll', reveal);
+
+function reveal(){
+
+var reveals =
+document.querySelectorAll('.reveal');
+
+for(var i=0;i<reveals.length;i++){
+
+var windowHeight =
+window.innerHeight;
+
+var elementTop =
+reveals[i].getBoundingClientRect().top;
+
+if(elementTop < windowHeight - 100){
+
+reveals[i].classList.add('active');
+
+}
+
+}
+
+}
+
+reveal();
+
+</script>
+
+</body>
+</html>
